@@ -3,9 +3,11 @@
 Capstone project for CS Fundamentals, showcasing my beginner developer skills.
 By Jayant Rathee, K.R. Mangalam University, Sohna (B.Tech CSE, Robotics and AI).
 
-**Live site:** https://jayantratheecserobotics-cpu.github.io/DeveloperPortfolio
-**GitHub:** https://github.com/jayantratheecserobotics-cpu
-**LinkedIn:** https://www.linkedin.com/in/jayant-rathee-cse-roboticsandai-a24699454/
+- **Live site:** https://jayantratheecserobotics-cpu.github.io/DeveloperPortfolio
+
+- **GitHub:** https://github.com/jayantratheecserobotics-cpu
+
+- **LinkedIn:** https://www.linkedin.com/in/jayant-rathee-cse-roboticsandai-a24699454/
 
 ## Sections
 1. **Linux/**: system profile, binary conversion, Linux command outputs

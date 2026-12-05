@@ -1,0 +1,17 @@
+==============================================
+ Name: Your Name | Roll No: XXXX | Date: Sat Dec  5 14:55:43 UTC 2026
+==============================================
+
+--- CPU ---
+Model: 12th Gen Intel(R) Core(TM) i7-12700H
+Cores: 20
+
+--- Memory ---
+Total: 7.6Gi   Used: 620Mi
+
+--- Top 3 Processes by CPU ---
+PID:79  CPU:0.0%  CMD:/usr/lib/systemd/systemd-resolved
+PID:206  CPU:0.0%  CMD:/usr/sbin/rsyslogd
+PID:496  CPU:0.0%  CMD:login
+
+Report generated successfully.
